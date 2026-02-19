@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Barbería</title>
+
+<style>
+body{
+margin:0;
+background:#000;
+font-family:Arial;
+}
+
+iframe{
+border:none;
+width:100%;
+height:100vh;
+}
+</style>
+</head>
+
+<body>
+
+<iframe src="https://gamma.app/embed/r5qbs62b55jz9m3" allow="fullscreen"></iframe>
+
+</body>
+</html>
